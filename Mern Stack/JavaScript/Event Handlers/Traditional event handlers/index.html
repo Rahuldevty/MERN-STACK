@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Traditional Event Handlers</title>
+    <style>
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        margin: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Traditional Event Handlers Example</h1>
+
+    <button onclick="showAlert()">Click Me</button>
+    <button onmouseover="changeText(this)" onmouseout="resetText(this)">
+      Hover Over Me
+    </button>
+
+    <p id="output" onclick="changeColor()">Click this text to change color</p>
+
+    <script>
+      function showAlert() {
+        alert("Button clicked!");
+      }
+
+      function changeText(element) {
+        element.innerText = "You're hovering!";
+      }
+
+      function resetText(element) {
+        element.innerText = "Hover Over Me";
+      }
+
+      function changeColor() {
+        const p = document.getElementById("output");
+        p.style.color = p.style.color === "blue" ? "black" : "blue";
+      }
+    </script>
+  </body>
+</html>

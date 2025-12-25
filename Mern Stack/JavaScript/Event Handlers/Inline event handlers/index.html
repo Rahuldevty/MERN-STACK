@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Inline Event Handler Test</title>
+  </head>
+  <body>
+    <h1>Test Inline Event Handlers</h1>
+
+    <button ondblclick="clickHandler()">Click Me</button>
+    <div
+      onmouseover="this.style.backgroundColor='yellow'"
+      style="padding: 10px; border: 1px solid #000"
+    >
+      Hover over me
+    </div>
+    <input
+      type="text"
+      onfocus="clickHandler()"
+      onblur="clickHandler1()"
+      placeholder="Type something..."
+    />
+    <form onsubmit="clickHandler()">
+      <input type="submit" value="Submit Form" />
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>

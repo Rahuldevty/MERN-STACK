@@ -1,0 +1,15 @@
+const pdt_card=document.querySelectorAll('.product-card')
+console.log(pdt_card)
+const pdt_name=document.querySelectorAll('.product-name')
+console.log(pdt_name)
+pdt_name.forEach((el)=>{
+    console.log(el.innerHTML)
+})
+const pdt_price=document.querySelectorAll('.product-price')
+console.log(pdt_price)
+pdt_price.forEach((mem)=>{
+    console.log(mem.innerHTML)
+})
+const pdt_rating=document.querySelectorAll('[data-rating="4.5"]')
+console.log(pdt_rating)
+pdt_rating.forEach((el)=> console.log(el.innerHTML))

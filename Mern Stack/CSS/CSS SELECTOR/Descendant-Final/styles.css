@@ -1,0 +1,10 @@
+.container p {
+  color: blueviolet;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.container .container2 p {
+  color: aqua;
+}
+.container > p {
+  color: bisque;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            justify-content: center;
+            flex-direction:column;
+            align-items: center;
+        }
+        #timer{
+            font-size: 2rem;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Countdown Timer</h1>
+    <p>Enter a time in seconds and start the countdown</p>
+    <input type="number" id="time1" placeholder="Enter seconds" min="1"/>
+    <button id="start1">Start Countdown</button>
+    <p id="timer">Time Left:</p>
+    <script src="timer.js"></script>
+</body>
+</html>

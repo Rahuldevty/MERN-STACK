@@ -1,0 +1,19 @@
+* {
+  color: blue;
+  background-color: brown;
+  margin: 0;
+  padding: 0;
+}
+#Main-Title {
+  color: chartreuse;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-style: italic;
+}
+#content {
+  color: cyan;
+  font-size: medium;
+}
+.sub_heading {
+  color: blueviolet;
+  font-style: italic;
+}

@@ -1,0 +1,10 @@
+.header {
+  background-color: yellow;
+  height: 100vh;
+}
+
+@media (min-width: 375px) {
+  .header {
+    background-color: blue;
+  }
+}

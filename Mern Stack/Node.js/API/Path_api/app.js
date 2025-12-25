@@ -1,0 +1,12 @@
+const { log } = require("console");
+const path = require("path");
+const filename = path.basename("/user/rahul");
+console.log(filename);
+const dirname = path.dirname("/user/rahul");
+console.log(dirname);
+const joinpath = path.join("/user", "test", "file.txt");
+console.log(joinpath);
+const resolve = path.resolve("text", "file.txt");
+console.log(resolve);
+const isabs = path.isAbsolute("/user");
+console.log(isabs);

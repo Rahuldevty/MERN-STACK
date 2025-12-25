@@ -1,0 +1,6 @@
+const first_pdt_card=document.querySelector('.product-card')
+console.log(first_pdt_card)
+console.log(document.querySelector('[data-rating="4.5"]'))
+const laptopel=document.querySelector('[data-category="laptop"]')
+console.log(laptopel)
+console.log(document.querySelector('#dashboard'))
